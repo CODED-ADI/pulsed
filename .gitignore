@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+prisma/dev.db
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+CLAUDE.md
+AGENTS.md
